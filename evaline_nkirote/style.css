@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif; /* simple font */
+  background: #fff;
+  color: #000;
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* Table basics */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 12px;
+}
+
+th, td {
+  border: 1px solid #000;
+  padding: 5px;
+  text-align: center;
+}
+
+/* Headings */
+thead th {
+  font-weight: bold;
+  font-size: 11px;
+}
+
+/* Break, Lunch, Clubs, Games, Form Tutor */
+td[rowspan] {
+  font-weight: bold;
+}
